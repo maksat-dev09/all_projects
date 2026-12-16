@@ -1,0 +1,7 @@
+Component,Example,Role,Compatibility
+CPU,6 cores,Executes instructions,Check motherboard socket
+Motherboard,Micro-ATX,Connects components,Match case form factor
+RAM,16 GB DDR4,Active working data,Check memory type
+SSD,512 GB NVMe,Long-term storage,Check M.2 NVMe support
+PSU,550 W,Power delivery,Allow capacity headroom
+Case,Micro-ATX,Protection and airflow,Check GPU length

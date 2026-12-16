@@ -1,0 +1,1 @@
+window.PH_SEARCH={filter(items,query,category,format){const q=(query||'').trim().toLocaleLowerCase('ru');return items.filter(x=>(!q||[x.title,x.company,x.category,x.description,x.requirements,x.city].join(' ').toLocaleLowerCase('ru').includes(q))&&(!category||category==='Все направления'||x.category===category)&&(!format||format==='Любой формат'||x.format===format));}};

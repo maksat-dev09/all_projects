@@ -1,0 +1,6 @@
+student_id,full_name,institution,specialty,course,placement_id,company,role,weeks
+S001,Айдана Садыкова,КГТУ,Информационные системы,2,P101,Northstar Digital,Frontend практикант,8
+S002,Тимур Абдылдаев,ОшГУ,Программная инженерия,3,P102,BrightStack,Python практикант,10
+S003,Мээрим Осмонова,КЭУ,Аналитика данных,2,P103,Data Orchard,Аналитик,6
+P101,,,,,P101,Northstar Digital,Frontend практикант,8
+P102,,,,,P102,BrightStack,Python практикант,10

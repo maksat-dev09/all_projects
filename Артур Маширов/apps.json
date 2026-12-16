@@ -1,0 +1,555 @@
+[
+  {
+    "id": 1,
+    "name": "Visual Studio Code",
+    "description": "Сайт проекта с интерактивной картой и симуляцией контрольных точек.",
+    "category": "Разработка",
+    "url": "https://code.visualstudio.com/"
+  },
+  {
+    "id": 2,
+    "name": "Google Docs",
+    "description": "Учебный текст о механике контрольных точек и возврате игрока.",
+    "category": "Документы",
+    "url": "https://docs.google.com/"
+  },
+  {
+    "id": 3,
+    "name": "Google Slides",
+    "description": "Презентация из шести слайдов о проекте и его защите.",
+    "category": "Презентации",
+    "url": "https://slides.google.com/"
+  },
+  {
+    "id": 4,
+    "name": "Microsoft Excel",
+    "description": "Таблица геометрии маршрута, формулы разрывов и диаграмма.",
+    "category": "Таблицы и данные",
+    "url": "https://www.microsoft.com/microsoft-365/excel"
+  },
+  {
+    "id": 5,
+    "name": "SQLite CLI",
+    "description": "Создание базы данных с площадками, инструментами и проверками.",
+    "category": "Базы данных",
+    "url": "https://sqlite.org/download.html"
+  },
+  {
+    "id": 6,
+    "name": "DBeaver",
+    "description": "Выборка контрольных точек и SQL-отчёт о прыжках.",
+    "category": "Базы данных",
+    "url": "https://dbeaver.io/"
+  },
+  {
+    "id": 7,
+    "name": "Blender",
+    "description": "3D-модель маршрута с шестью площадками, материалами и двумя арками.",
+    "category": "3D и графика",
+    "url": "https://www.blender.org/"
+  },
+  {
+    "id": 8,
+    "name": "Интерпретатор Python",
+    "description": "Расчёт расстояний между платформами из CSV-файла.",
+    "category": "Разработка",
+    "url": "https://www.python.org/downloads/"
+  },
+  {
+    "id": 9,
+    "name": "Node.js",
+    "description": "Проверка порядка площадок и построение текстовой карты.",
+    "category": "Разработка",
+    "url": "https://nodejs.org/"
+  },
+  {
+    "id": 10,
+    "name": "PowerShell",
+    "description": "Аудит файлов проекта по расширениям.",
+    "category": "Системные инструменты",
+    "url": "https://learn.microsoft.com/powershell/"
+  },
+  {
+    "id": 11,
+    "name": "Git",
+    "description": "История изменений маршрута и логики контрольных точек.",
+    "category": "Разработка",
+    "url": "https://git-scm.com/"
+  },
+  {
+    "id": 12,
+    "name": "Audacity",
+    "description": "Подготовка звукового сигнала активации контрольной точки.",
+    "category": "Аудио и видео",
+    "url": "https://www.audacityteam.org/"
+  },
+  {
+    "id": 13,
+    "name": "VLC",
+    "description": "Просмотр звукового маршрута из четырёх подписанных фрагментов.",
+    "category": "Аудио и видео",
+    "url": "https://www.videolan.org/vlc/"
+  },
+  {
+    "id": 14,
+    "name": "Krita",
+    "description": "Создание обложки проекта с отдельными слоями фона и рисунка.",
+    "category": "3D и графика",
+    "url": "https://krita.org/"
+  },
+  {
+    "id": 15,
+    "name": "GIMP",
+    "description": "Карточка механики контрольных точек с редактируемым фоном.",
+    "category": "3D и графика",
+    "url": "https://www.gimp.org/"
+  },
+  {
+    "id": 16,
+    "name": "Inkscape",
+    "description": "Редактируемый векторный значок контрольной точки.",
+    "category": "3D и графика",
+    "url": "https://inkscape.org/"
+  },
+  {
+    "id": 17,
+    "name": "Microsoft Paint",
+    "description": "Растровая схема высот платформ в формате BMP.",
+    "category": "3D и графика",
+    "url": "https://apps.microsoft.com/detail/9pcfs5b6t72h"
+  },
+  {
+    "id": 18,
+    "name": "Блокнот Windows",
+    "description": "Краткая памятка игроку в TXT.",
+    "category": "Документы",
+    "url": "https://apps.microsoft.com/detail/9msmlrh6lzf3"
+  },
+  {
+    "id": 19,
+    "name": "OBS Studio",
+    "description": "Заставка для записи защиты проекта через источник «Браузер».",
+    "category": "Аудио и видео",
+    "url": "https://obsproject.com/"
+  },
+  {
+    "id": 20,
+    "name": "diagrams.net",
+    "description": "Блок-схема переходов от старта к точкам A, B и финишу.",
+    "category": "Диаграммы",
+    "url": "https://www.diagrams.net/"
+  },
+  {
+    "id": 21,
+    "name": "Freeplane",
+    "description": "Карта идей для защиты проекта.",
+    "category": "Диаграммы",
+    "url": "https://www.freeplane.org/"
+  },
+  {
+    "id": 22,
+    "name": "Mermaid Live Editor",
+    "description": "Диаграмма состояний игрока и возвратов после падения.",
+    "category": "Диаграммы",
+    "url": "https://mermaid.live/"
+  },
+  {
+    "id": 23,
+    "name": "Jupyter Notebook",
+    "description": "Разбор высот и график площадок в блокноте.",
+    "category": "Анализ данных",
+    "url": "https://jupyter.org/"
+  },
+  {
+    "id": 24,
+    "name": "Postman",
+    "description": "Коллекция GET-запросов для маршрута, точки A и проверки ошибочного ID.",
+    "category": "Разработка",
+    "url": "https://www.postman.com/"
+  },
+  {
+    "id": 25,
+    "name": "Swagger Editor",
+    "description": "Спецификация API с форматами ответов 200 и 404.",
+    "category": "Разработка",
+    "url": "https://editor.swagger.io/"
+  },
+  {
+    "id": 26,
+    "name": "Docker Desktop",
+    "description": "Контейнер для локального API маршрута.",
+    "category": "Разработка",
+    "url": "https://www.docker.com/products/docker-desktop/"
+  },
+  {
+    "id": 27,
+    "name": "Tinkercad",
+    "description": "STL-модель таблички контрольной площадки для импорта.",
+    "category": "3D и графика",
+    "url": "https://www.tinkercad.com/"
+  },
+  {
+    "id": 28,
+    "name": "3D Slash",
+    "description": "Ступенчатый блок препятствия для воксельного редактирования.",
+    "category": "3D и графика",
+    "url": "https://www.3dslash.net/"
+  },
+  {
+    "id": 29,
+    "name": "FreeCAD",
+    "description": "Параметрическая платформа с настройкой длины, ширины и высоты.",
+    "category": "3D и графика",
+    "url": "https://www.freecad.org/"
+  },
+  {
+    "id": 30,
+    "name": "Godot",
+    "description": "Мини-проект с кнопками симуляции этапов игрока.",
+    "category": "Игровая разработка",
+    "url": "https://godotengine.org/"
+  },
+  {
+    "id": 31,
+    "name": "Unity",
+    "description": "Скрипт визуализации профиля платформ в сцене Unity.",
+    "category": "Игровая разработка",
+    "url": "https://unity.com/"
+  },
+  {
+    "id": 32,
+    "name": "Power BI Desktop",
+    "description": "Power Query для набора площадок и разделения маршрута на участки.",
+    "category": "Анализ данных",
+    "url": "https://www.microsoft.com/power-platform/products/power-bi/desktop"
+  },
+  {
+    "id": 33,
+    "name": "Blockbench",
+    "description": "Редактируемая модель контрольной площадки с аркой и маяками.",
+    "category": "3D и графика",
+    "url": "https://www.blockbench.net/"
+  },
+  {
+    "id": 34,
+    "name": "MeshLab",
+    "description": "Просмотр геометрии трассы: сетка из вершин и треугольников.",
+    "category": "3D и графика",
+    "url": "https://www.meshlab.net/"
+  },
+  {
+    "id": 35,
+    "name": "Microsoft Access",
+    "description": "Импорт площадок и сохранённая выборка по высоте.",
+    "category": "Базы данных",
+    "url": "https://www.microsoft.com/microsoft-365/access"
+  },
+  {
+    "id": 36,
+    "name": "PostgreSQL",
+    "description": "Представление участков маршрута и расчёт набора высоты.",
+    "category": "Базы данных",
+    "url": "https://www.postgresql.org/"
+  },
+  {
+    "id": 37,
+    "name": "MySQL Workbench",
+    "description": "Запрос минимальной и максимальной высоты по участкам маршрута.",
+    "category": "Базы данных",
+    "url": "https://www.mysql.com/products/workbench/"
+  },
+  {
+    "id": 38,
+    "name": "MongoDB Compass",
+    "description": "Документы площадок и фильтр контрольных точек.",
+    "category": "Базы данных",
+    "url": "https://www.mongodb.com/products/tools/compass"
+  },
+  {
+    "id": 39,
+    "name": "Redis Insight",
+    "description": "Учебная запись временного прогресса игрока в Hash.",
+    "category": "Базы данных",
+    "url": "https://redis.io/insight/"
+  },
+  {
+    "id": 40,
+    "name": "Gnuplot",
+    "description": "График высоты каждой площадки с выделением точек A и B.",
+    "category": "Анализ данных",
+    "url": "http://www.gnuplot.info/"
+  },
+  {
+    "id": 41,
+    "name": "RStudio",
+    "description": "Расчёт распределения высоты и график подъёма между площадками.",
+    "category": "Анализ данных",
+    "url": "https://posit.co/download/rstudio-desktop/"
+  },
+  {
+    "id": 42,
+    "name": "GNU Octave",
+    "description": "Расчёт разрывов между площадками и график ширины.",
+    "category": "Анализ данных",
+    "url": "https://octave.org/"
+  },
+  {
+    "id": 43,
+    "name": "GeoGebra",
+    "description": "Координатный чертёж и измерение расстояния между A и B.",
+    "category": "Анализ данных",
+    "url": "https://www.geogebra.org/"
+  },
+  {
+    "id": 44,
+    "name": "Desmos",
+    "description": "Интерактивный профиль площадок с подвижным маркером X.",
+    "category": "Анализ данных",
+    "url": "https://www.desmos.com/calculator"
+  },
+  {
+    "id": 45,
+    "name": "Figma",
+    "description": "Редактируемый макет первого экрана сайта.",
+    "category": "Дизайн интерфейса",
+    "url": "https://www.figma.com/"
+  },
+  {
+    "id": 46,
+    "name": "Penpot",
+    "description": "Макет интерфейса для отображения этапов игрока.",
+    "category": "Дизайн интерфейса",
+    "url": "https://penpot.app/"
+  },
+  {
+    "id": 47,
+    "name": "Canva",
+    "description": "Макет приглашения на демонстрацию проекта.",
+    "category": "Дизайн интерфейса",
+    "url": "https://www.canva.com/"
+  },
+  {
+    "id": 48,
+    "name": "Scribus",
+    "description": "Одностраничный макет листовки для вёрстки.",
+    "category": "Документы",
+    "url": "https://www.scribus.net/"
+  },
+  {
+    "id": 49,
+    "name": "Photopea",
+    "description": "Эскиз карточки достижений со значками завершения.",
+    "category": "Дизайн интерфейса",
+    "url": "https://www.photopea.com/"
+  },
+  {
+    "id": 50,
+    "name": "LibreOffice Draw",
+    "description": "Схема действий игрока и сервера при активации контрольной точки.",
+    "category": "Диаграммы",
+    "url": "https://www.libreoffice.org/discover/draw/"
+  },
+  {
+    "id": 51,
+    "name": "Chrome DevTools",
+    "description": "Сниппет Performance API для замера построения списка площадок.",
+    "category": "Разработка",
+    "url": "https://developer.chrome.com/docs/devtools/"
+  },
+  {
+    "id": 52,
+    "name": "IntelliJ IDEA",
+    "description": "Java-модель состояния игрока и доступа к финишу.",
+    "category": "Разработка",
+    "url": "https://www.jetbrains.com/idea/"
+  },
+  {
+    "id": 53,
+    "name": "Android Studio",
+    "description": "Компонент Jetpack Compose для отображения текущей точки.",
+    "category": "Разработка",
+    "url": "https://developer.android.com/studio"
+  },
+  {
+    "id": 54,
+    "name": "Vite",
+    "description": "Мини-сайт статистики с локальным JSON и командами dev/build.",
+    "category": "Разработка",
+    "url": "https://vite.dev/"
+  },
+  {
+    "id": 55,
+    "name": "curl",
+    "description": "Два запроса к локальному API для сравнения старта и точки B.",
+    "category": "Разработка",
+    "url": "https://curl.se/"
+  },
+  {
+    "id": 56,
+    "name": "GitHub Desktop",
+    "description": "История правок текста интерфейса для сравнения изменений.",
+    "category": "Разработка",
+    "url": "https://desktop.github.com/"
+  },
+  {
+    "id": 57,
+    "name": "Scratch",
+    "description": "Мини-демо, где клавиши A и B открывают точки по порядку.",
+    "category": "Обучение и прототипы",
+    "url": "https://scratch.mit.edu/"
+  },
+  {
+    "id": 58,
+    "name": "Aseprite",
+    "description": "Спрайт маяка из четырёх кадров размером 32 × 32.",
+    "category": "Дизайн интерфейса",
+    "url": "https://www.aseprite.org/"
+  },
+  {
+    "id": 59,
+    "name": "AutoCAD",
+    "description": "План площадок сверху в масштабе один stud на единицу.",
+    "category": "3D и графика",
+    "url": "https://www.autodesk.com/products/autocad/overview"
+  },
+  {
+    "id": 60,
+    "name": "Arduino IDE",
+    "description": "Симуляция индикаторов контрольных точек A и B на светодиодах.",
+    "category": "Электроника",
+    "url": "https://www.arduino.cc/en/software/"
+  },
+  {
+    "id": 61,
+    "name": "DaVinci Resolve",
+    "description": "Субтитры для демонстрационного ролика о возврате к контрольной точке.",
+    "category": "Аудио и видео",
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+  },
+  {
+    "id": 62,
+    "name": "FFmpeg",
+    "description": "Подготовка исходных кадров и команда сборки анимированной карты.",
+    "category": "Аудио и видео",
+    "url": "https://ffmpeg.org/"
+  },
+  {
+    "id": 63,
+    "name": "7-Zip",
+    "description": "Архив материалов для переноса: значок, спрайты и схема.",
+    "category": "Системные инструменты",
+    "url": "https://www.7-zip.org/"
+  },
+  {
+    "id": 64,
+    "name": "Obsidian",
+    "description": "Связанные заметки о маршруте, механике возврата и проверках.",
+    "category": "Документы",
+    "url": "https://obsidian.md/"
+  },
+  {
+    "id": 65,
+    "name": "DB Browser for SQLite",
+    "description": "Редактируемая база наблюдений с ожидаемыми результатами.",
+    "category": "Базы данных",
+    "url": "https://sqlitebrowser.org/"
+  },
+  {
+    "id": 66,
+    "name": "pgAdmin",
+    "description": "Представление для проверки доступности следующего прыжка.",
+    "category": "Базы данных",
+    "url": "https://www.pgadmin.org/"
+  },
+  {
+    "id": 67,
+    "name": "WinRAR",
+    "description": "Архив для передачи 3D-модели с текстурными материалами.",
+    "category": "Системные инструменты",
+    "url": "https://www.win-rar.com/"
+  },
+  {
+    "id": 68,
+    "name": "Microsoft Photos",
+    "description": "Фотокарточка со схемой прохождения и координатами.",
+    "category": "3D и графика",
+    "url": "https://apps.microsoft.com/detail/9wzdncrfjbh4"
+  },
+  {
+    "id": 69,
+    "name": "Windows Media Player",
+    "description": "Аудиоподсказки по порядку контрольных точек в одном треке.",
+    "category": "Аудио и видео",
+    "url": "https://support.microsoft.com/windows/windows-media-player"
+  },
+  {
+    "id": 70,
+    "name": "Python IDLE",
+    "description": "Рисование профиля маршрута с помощью turtle.",
+    "category": "Разработка",
+    "url": "https://docs.python.org/3/library/idle.html"
+  },
+  {
+    "id": 71,
+    "name": ".NET SDK",
+    "description": "Консольный расчёт возврата к последней контрольной точке.",
+    "category": "Разработка",
+    "url": "https://dotnet.microsoft.com/download"
+  },
+  {
+    "id": 72,
+    "name": "Graphviz",
+    "description": "Граф связей игровых объектов и скриптов.",
+    "category": "Диаграммы",
+    "url": "https://graphviz.org/"
+  },
+  {
+    "id": 73,
+    "name": "PlantUML",
+    "description": "Диаграмма взаимодействия игрока и сервера при падении.",
+    "category": "Диаграммы",
+    "url": "https://plantuml.com/"
+  },
+  {
+    "id": 74,
+    "name": "Pandoc",
+    "description": "Исходник памятки для преобразования в HTML или DOCX.",
+    "category": "Документы",
+    "url": "https://pandoc.org/"
+  },
+  {
+    "id": 75,
+    "name": "pdfLaTeX",
+    "description": "Лист с выводом формулы расстояния между краями платформ.",
+    "category": "Документы",
+    "url": "https://www.tug.org/texlive/"
+  },
+  {
+    "id": 76,
+    "name": "Typst CLI",
+    "description": "Лист характеристик маршрута для печати.",
+    "category": "Документы",
+    "url": "https://typst.app/"
+  },
+  {
+    "id": 77,
+    "name": "OpenSCAD",
+    "description": "Параметрический дорожный указатель для зоны A.",
+    "category": "3D и графика",
+    "url": "https://openscad.org/"
+  },
+  {
+    "id": 78,
+    "name": "PrusaSlicer",
+    "description": "Макет сменной площадки для просмотра слоёв 3D-печати.",
+    "category": "3D и графика",
+    "url": "https://www.prusa3d.com/page/prusaslicer_424/"
+  },
+  {
+    "id": 79,
+    "name": "JSCAD Editor",
+    "description": "Генератор геометрии с настройкой длины платформы.",
+    "category": "3D и графика",
+    "url": "https://openjscad.xyz/"
+  }
+]

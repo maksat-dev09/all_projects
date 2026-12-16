@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyRoute — каталог 80 приложений</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="top">
+  <div class="nav"><a class="brand" href="/">SKY<span>ROUTE</span></a><span class="nav-note">Каталог инструментов проекта</span></div>
+  <section class="hero">
+    <div class="eyebrow">ЕДИНЫЙ СПРАВОЧНИК · 79 ИНСТРУМЕНТОВ</div>
+    <h1>Все приложения<br><em>в одном месте.</em></h1>
+    <p>Каталог программ и инструментов, использованных в проекте «Небесный маршрут». Ищи приложение, изучай назначение и открывай официальный сайт одним нажатием.</p>
+    <div class="stats"><div><b id="total">79</b><small>приложений</small></div><div><b id="categories">—</b><small>категорий</small></div><div><b>1</b><small>общий каталог</small></div></div>
+  </section>
+</header>
+<main class="wrap">
+  <section class="toolbar">
+    <div class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Найти приложение или описание..."></div>
+    <select id="category"><option value="">Все категории</option></select>
+    <select id="sort"><option value="asc">По номеру: сначала 1</option><option value="desc">По номеру: сначала 79</option><option value="name">По названию: А—Я</option></select>
+  </section>
+  <div class="results"><span id="resultCount">Загрузка каталога...</span><span>Выбери карточку, чтобы узнать подробности</span></div>
+  <section id="cards" class="cards"></section>
+  <div id="empty" class="empty" hidden>Ничего не найдено. Попробуй изменить запрос или категорию.</div>
+</main>
+<footer><div class="footer-inner"><b>SKYROUTE / 79</b><span>Учебный каталог приложений и инструментов</span><span>Проект «Небесный маршрут»</span></div></footer>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>

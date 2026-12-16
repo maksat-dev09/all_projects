@@ -1,0 +1,1 @@
+CREATE TABLE company(company_id INTEGER PRIMARY KEY,name TEXT,city TEXT,focus TEXT,internship_places INTEGER); INSERT INTO company VALUES(1,'Northstar Digital','Bishkek','Web development',3); INSERT INTO company VALUES(2,'BrightStack','Osh','Python and API',2); INSERT INTO company VALUES(3,'Data Orchard','Remote','Data analytics',2);

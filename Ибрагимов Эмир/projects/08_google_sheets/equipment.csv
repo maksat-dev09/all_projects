@@ -1,0 +1,6 @@
+Asset,Type,Model,Room,Status,Owner
+PC-001,Laptop,ThinkBook 14,A-201,Working,K. Imanalieva
+PC-002,Monitor,Dell P2422H,A-201,Working,K. Imanalieva
+PC-003,Router,Archer AX20,Server room,Check,N. Sadykov
+PC-004,Laptop,Acer Aspire 5,A-202,Spare,T. Abdyldaev
+PC-005,Switch,CBS110-8T,Server room,Working,N. Sadykov

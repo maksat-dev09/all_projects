@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Помочь: Тёплые руки{% endblock %}
+{% block h1 %}Сделать пожертвование{% endblock %}
+{% block lead %}Выберите проект и сумму. Ниже сразу видно, что она даст.{% endblock %}
+{% block main %}
+<section class="wrap donate">
+  <form id="donateForm" novalidate>
+    <fieldset>
+      <legend>Проект</legend>
+      <select id="project"></select>
+    </fieldset>
+    <fieldset>
+      <legend>Сумма</legend>
+      <div class="amounts" id="amounts"></div>
+      <input type="number" id="custom" min="50" placeholder="Другая сумма, сом">
+    </fieldset>
+    <label class="check"><input type="checkbox" id="monthly"> Повторять каждый месяц</label>
+    <p class="impact" id="impact"></p>
+    <label>Имя (необязательно)<input type="text" id="dname" maxlength="60" placeholder="Айбек"></label>
+    <button class="btn" type="submit">Пожертвовать</button>
+    <p id="dmsg" role="status"></p>
+    <small class="demo">Демонстрационная версия: пожертвование записывается в базу сайта, но оплата не подключена.</small>
+  </form>
+</section>
+{% endblock %}

@@ -1,0 +1,47 @@
+{
+    "sources":  [
+                    {
+                        "name":  "Screen capture",
+                        "type":  "monitor_capture",
+                        "settings":  {
+                                         "show_cursor":  true,
+                                         "monitor":  0
+                                     }
+                    },
+                    {
+                        "name":  "Microphone",
+                        "type":  "audio_input_capture",
+                        "settings":  {
+                                         "device_id":  "default"
+                                     }
+                    },
+                    {
+                        "name":  "Lesson title",
+                        "type":  "text_gdiplus",
+                        "settings":  {
+                                         "text":  "Как устроен компьютер · учебная демонстрация"
+                                     }
+                    }
+                ],
+    "scene_order":  [
+                        "Компоненты",
+                        "Рабочий стол",
+                        "Итог"
+                    ],
+    "name":  "PRACTICE HUB · демонстрация компонентов ПК",
+    "note":  "Сценарий и настройки. Это не запись видео; захват выполните в OBS.",
+    "recording_plan":  [
+                           {
+                               "time":  "00:00–00:20",
+                               "action":  "Показать CPU, RAM, SSD на учебной схеме."
+                           },
+                           {
+                               "time":  "00:20–00:50",
+                               "action":  "Объяснить путь данных от ввода до сохранения."
+                           },
+                           {
+                               "time":  "00:50–01:05",
+                               "action":  "Повторить роли компонентов."
+                           }
+                       ]
+}

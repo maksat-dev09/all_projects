@@ -1,0 +1,12 @@
+# Local PowerShell cache created by the editor/runtime
+Microsoft/Windows/PowerShell/ModuleAnalysisCache
+
+# Keep the Git exercise repository separate from the main PRACTICE HUB repo
+projects/39_github/.git/
+
+# Common local editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

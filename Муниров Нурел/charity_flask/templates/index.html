@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block hero %}
+<section class="hero">
+  <div>
+    <h1>Зима в горах длится полгода. Поможем семьям пережить её в тепле</h1>
+    <p>Мы собираем тёплую одежду, топливо и школьные наборы для семей в Бишкеке и сёлах Кыргызстана. Каждый перевод идёт на конкретный проект.</p>
+    <a class="btn" href="{{ url_for('donate_page') }}">Помочь сейчас</a>
+  </div>
+  <aside class="meter" aria-live="polite">
+    <span>Собрано за этот год</span>
+    <strong id="total">0 сом</strong>
+    <div class="bar"><i id="totalBar"></i></div>
+    <small id="totalNote"></small>
+  </aside>
+</section>
+{% endblock %}
+{% block main %}
+<section class="wrap">
+  <h2>Куда идут деньги</h2>
+  <div class="cards" id="cards"></div>
+  <p style="margin-top:24px"><a href="{{ url_for('projects_page') }}">Все проекты</a></p>
+</section>
+<section class="wrap facts">
+  <div><strong>100%</strong><p>пожертвований идёт на выбранный проект, расходы фонда оплачивают партнёры</p></div>
+  <div><strong>Каждый месяц</strong><p>публикуем отчёт: сколько собрано и что куплено, с чеками</p></div>
+  <div><strong>Лично</strong><p>волонтёры сами привозят помощь семьям и присылают фотоотчёт</p></div>
+</section>
+<section class="wrap cta">
+  <h2>Хотите помочь не только деньгами?</h2>
+  <p>Нам нужны водители, фасовщики и те, кто может привезти помощь семье.</p>
+  <a class="btn" href="{{ url_for('volunteer_page') }}">Стать волонтёром</a>
+</section>
+{% endblock %}

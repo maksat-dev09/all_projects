@@ -1,0 +1,86 @@
+solid computer_case
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 0
+   vertex 46 42 0
+   vertex 46 0 0
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 0
+   vertex 0 42 0
+   vertex 46 42 0
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 25
+   vertex 46 0 25
+   vertex 46 42 25
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 25
+   vertex 46 42 25
+   vertex 0 42 25
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 0
+   vertex 46 0 0
+   vertex 46 0 25
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 0 0
+   vertex 46 0 25
+   vertex 0 0 25
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 46 0 0
+   vertex 46 42 0
+   vertex 46 42 25
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 46 0 0
+   vertex 46 42 25
+   vertex 46 0 25
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 46 42 0
+   vertex 0 42 0
+   vertex 0 42 25
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 46 42 0
+   vertex 0 42 25
+   vertex 46 42 25
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 42 0
+   vertex 0 0 0
+   vertex 0 0 25
+  endloop
+ endfacet
+ facet normal 0 0 1
+  outer loop
+   vertex 0 42 0
+   vertex 0 0 25
+   vertex 0 42 25
+  endloop
+ endfacet
+endsolid computer_case

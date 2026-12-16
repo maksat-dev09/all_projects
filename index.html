@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1a1f3a 50%, #0f172a 100%);
+            color: #f1f5f9;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        .header {
+            padding: 60px 20px 80px;
+            text-align: center;
+        }
+
+        .header-title {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #fff 0%, #cbd5e1 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header-subtitle {
+            font-size: 20px;
+            color: #cbd5e1;
+            margin-bottom: 40px;
+        }
+
+        .stats-row {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: 700;
+            color: #60a5fa;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #94a3b8;
+            text-transform: uppercase;
+        }
+
+        /* Search */
+        .search-container {
+            max-width: 500px;
+            margin: 0 auto 60px;
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 14px 18px 14px 44px;
+            font-size: 16px;
+            background: rgba(30, 41, 59, 0.5);
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #f1f5f9;
+            transition: all 0.3s;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+
+        .search-input::placeholder {
+            color: #94a3b8;
+        }
+
+        /* Grid */
+        .students-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+
+        .student-card {
+            padding: 24px;
+            border-radius: 12px;
+            background: rgba(30, 41, 59, 0.5);
+            border: 1px solid rgba(100, 116, 139, 0.2);
+            transition: all 0.3s;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .student-card:hover {
+            border-color: #3b82f6;
+            background: rgba(30, 41, 59, 0.7);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(59, 130, 246, 0.15);
+        }
+
+        .student-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: 700;
+            color: white;
+            margin: 0 auto 16px;
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+        }
+
+        .student-name {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .student-info {
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        .status-badge {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 4px 10px;
+            font-size: 12px;
+            font-weight: 600;
+            background: #334155;
+            border-radius: 4px;
+            color: #cbd5e1;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .empty-state-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        .empty-state-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .empty-state-text {
+            color: #94a3b8;
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .header-title {
+                font-size: 36px;
+            }
+
+            .header-subtitle {
+                font-size: 16px;
+            }
+
+            .students-grid {
+                grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+                gap: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header" id="header">
+            <h1 class="header-title">Student Showcase</h1>
+            <p class="header-subtitle">Click on a student to view their project</p>
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-number" id="stat-students">0</div>
+                    <div class="stat-label">Students</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="stat-projects">0</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+            </div>
+        </header>
+
+        <div class="search-container" id="search-container">
+            <input 
+                type="text" 
+                class="search-input" 
+                id="search-input" 
+                placeholder="Search students..."
+            >
+        </div>
+
+        <section class="students-grid" id="students-grid">
+        </section>
+
+        <div class="empty-state" id="empty-state" style="display: none;">
+            <div class="empty-state-icon">📂</div>
+            <h2 class="empty-state-title">No data available</h2>
+            <p class="empty-state-text">Please run <code>node build.js</code> to load student projects</p>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script>
+        const app = {
+            students: {},
+            filteredStudents: []
+        };
+
+        const typeIcons = {
+            'web': '🌐',
+            'python': '🐍',
+            'word': '📄',
+            'excel': '📊',
+            'powerpoint': '🎯',
+            'pdf': '📕',
+            'image': '🖼️',
+            'video': '🎬',
+            'audio': '🎵',
+            'archive': '📦',
+            'text': '📝',
+            'code': '💻',
+            'folder': '📂',
+            'other': '❓'
+        };
+
+        function init() {
+            if (!window.PORTFOLIO) {
+                showEmptyState();
+                return;
+            }
+
+            app.students = window.PORTFOLIO.students;
+            updateStats(window.PORTFOLIO.stats);
+            renderStudents();
+            setupEventListeners();
+        }
+
+        function updateStats(stats) {
+            document.getElementById('stat-students').textContent = stats.total_students;
+            document.getElementById('stat-projects').textContent = stats.total_students;
+        }
+
+        function renderStudents(filter = '') {
+            const grid = document.getElementById('students-grid');
+            const emptyState = document.getElementById('empty-state');
+            
+            const students = Object.values(app.students);
+            
+            let filtered = students;
+            if (filter) {
+                filtered = students.filter(s => 
+                    s.name.toLowerCase().includes(filter.toLowerCase())
+                );
+            }
+
+            app.filteredStudents = filtered;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                if (filter) {
+                    emptyState.style.display = 'block';
+                    emptyState.innerHTML = `
+                        <div class="empty-state-icon">🔍</div>
+                        <h2 class="empty-state-title">No students found</h2>
+                        <p class="empty-state-text">Try a different search term</p>
+                    `;
+                } else {
+                    emptyState.style.display = 'block';
+                }
+                return;
+            }
+
+            emptyState.style.display = 'none';
+
+            const projectsNeedingBackend = [
+                'Артур Маширов',
+                'Каримов.Мухаммадазиз',
+                'Курмантаев Самат',
+                'Муниров Нурел'
+            ];
+
+            grid.innerHTML = filtered.map(student => {
+                const project = student.projects[0];
+                const projectType = project.type;
+                const icon = typeIcons[projectType] || '❓';
+                const firstLetter = student.name.charAt(0).toUpperCase();
+                const needsBackend = projectsNeedingBackend.includes(student.name);
+                const statusBadge = needsBackend ? '<span class="status-badge">⚙️ Backend</span>' : '';
+
+                return `
+                    <div class="student-card" onclick="openProject('${escapeAttr(student.name)}')">
+                        <div class="student-avatar">${firstLetter}</div>
+                        <div class="student-name">${escapeHtml(student.name)}</div>
+                        <div class="student-info">${icon} ${projectType}</div>
+                        <div class="student-info">${project.formatted_size}</div>
+                        ${statusBadge}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function openProject(studentName) {
+            const student = app.students[studentName];
+            if (!student || !student.projects[0]) return;
+
+            const project = student.projects[0];
+            if (project.type === 'web') {
+                // Check if it's an external URL
+                if (project.external || project.url.startsWith('http')) {
+                    // Open external URL in new tab
+                    window.open(project.url, '_blank');
+                } else {
+                    // For local projects, check if file needs backend
+                    const projectsNeedingBackend = [
+                        'Артур Маширов',
+                        'Жаркынбаева Айдана',
+                        'Каримов.Мухаммадазиз',
+                        'Курмантаев Самат',
+                        'Муниров Нурел',
+                        'Турусбекова Наргиза'
+                    ];
+                    
+                    if (projectsNeedingBackend.includes(studentName)) {
+                        let message = `⚠️ Project "${studentName}" requires backend setup:\n\n`;
+                        
+                        if (studentName === 'Артур Маширов' || 
+                            studentName === 'Каримов.Мухаммадазиз' || 
+                            studentName === 'Муниров Нурел') {
+                            message += 'Flask Application\nRun: python app.py\nPort: http://localhost:5000';
+                        } else if (studentName === 'Курмантаев Самат') {
+                            message += 'Django Application\nRun: python manage.py runserver\nPort: http://localhost:8000';
+                        } else if (studentName === 'Жаркынбаева Айдана') {
+                            message += 'Vite React App\nRun: npm run dev\nPort: http://localhost:5173';
+                        } else if (studentName === 'Турусбекова Наргиза') {
+                            message += 'Streamlit App\nRun: streamlit run app.py\nPort: http://localhost:8501';
+                        }
+                        
+                        alert(message);
+                    } else {
+                        // Navigate to local project
+                        window.location.href = `/${project.url}`;
+                    }
+                }
+            } else {
+                alert(`Project type "${project.type}" viewer not implemented yet`);
+            }
+        }
+
+        function setupEventListeners() {
+            const searchInput = document.getElementById('search-input');
+            searchInput.addEventListener('input', (e) => {
+                renderStudents(e.target.value);
+            });
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function escapeAttr(text) {
+            return text.replace(/'/g, "\\'").replace(/"/g, '\\"');
+        }
+
+        document.addEventListener('DOMContentLoaded', init);
+        init();
+    </script>
+</body>
+</html>

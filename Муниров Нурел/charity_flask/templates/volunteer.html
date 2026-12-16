@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Волонтёрам: Тёплые руки{% endblock %}
+{% block h1 %}Стать волонтёром{% endblock %}
+{% block lead %}Нужны водители, фасовщики, переводчики и те, кто может приехать к семье и привезти помощь.{% endblock %}
+{% block main %}
+<section class="wrap volunteer" style="border-top:0">
+  <form id="volForm" novalidate>
+    <label>Имя<input type="text" id="vname" maxlength="80"></label>
+    <label>Телефон<input type="tel" id="vphone" placeholder="+996 700 123 456"></label>
+    <label>Чем можете помочь
+      <select id="vrole">{% for r in roles %}<option>{{ r }}</option>{% endfor %}</select>
+    </label>
+    <button class="btn" type="submit">Записаться</button>
+    <p id="vmsg" role="status"></p>
+  </form>
+</section>
+{% endblock %}

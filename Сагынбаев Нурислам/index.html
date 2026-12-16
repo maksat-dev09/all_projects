@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фонд «Тёплые руки»: благотворительность в Кыргызстане</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#">Тёплые руки</a>
+    <nav>
+      <a href="#projects">Проекты</a>
+      <a href="#donate">Помочь</a>
+      <a href="#volunteer">Волонтёрам</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Зима в горах длится полгода. Поможем семьям пережить её в тепле</h1>
+      <p>Мы собираем тёплую одежду, топливо и школьные наборы для семей в Бишкеке и сёлах Кыргызстана. Каждый перевод идёт на конкретный проект.</p>
+      <a class="btn" href="#donate">Помочь сейчас</a>
+    </div>
+    <aside class="meter" aria-live="polite">
+      <span>Собрано за этот год</span>
+      <strong id="total">0 сом</strong>
+      <div class="bar"><i id="totalBar"></i></div>
+      <small id="totalNote"></small>
+    </aside>
+  </section>
+
+  <main>
+    <section id="projects" class="wrap">
+      <h2>Проекты, на которые идут деньги</h2>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="wrap facts">
+      <div><strong>100%</strong><p>пожертвований идёт на выбранный проект, расходы фонда оплачивают партнёры</p></div>
+      <div><strong>Каждый месяц</strong><p>публикуем отчёт: сколько собрано и что куплено, с чеками</p></div>
+      <div><strong>Лично</strong><p>волонтёры сами привозят помощь семьям и присылают фотоотчёт</p></div>
+    </section>
+
+    <section id="donate" class="wrap donate">
+      <h2>Сделать пожертвование</h2>
+      <form id="donateForm" novalidate>
+        <fieldset>
+          <legend>Проект</legend>
+          <select id="project"></select>
+        </fieldset>
+        <fieldset>
+          <legend>Сумма</legend>
+          <div class="amounts" id="amounts"></div>
+          <input type="number" id="custom" min="50" placeholder="Другая сумма, сом">
+        </fieldset>
+        <label class="check"><input type="checkbox" id="monthly"> Повторять каждый месяц</label>
+        <p class="impact" id="impact"></p>
+        <label>Имя (необязательно)<input type="text" id="dname" placeholder="Айбек"></label>
+        <button class="btn" type="submit">Пожертвовать</button>
+        <p id="dmsg" role="status"></p>
+        <small class="demo">Это демонстрационная версия: оплата не подключена, сумма добавляется только на вашем экране.</small>
+      </form>
+    </section>
+
+    <section id="volunteer" class="wrap volunteer">
+      <h2>Стать волонтёром</h2>
+      <p>Нужны водители, фасовщики, переводчики и те, кто может приехать к семье и привезти помощь.</p>
+      <form id="volForm" novalidate>
+        <label>Имя<input type="text" id="vname"></label>
+        <label>Телефон<input type="tel" id="vphone" placeholder="+996 700 123 456"></label>
+        <label>Чем можете помочь
+          <select id="vrole">
+            <option>Привезти помощь семьям</option>
+            <option>Фасовать и собирать наборы</option>
+            <option>Вести соцсети и фото</option>
+            <option>Другое</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">Записаться</button>
+        <p id="vmsg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>Фонд «Тёплые руки». Названия, суммы и проекты на сайте вымышленные, их нужно заменить на ваши.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

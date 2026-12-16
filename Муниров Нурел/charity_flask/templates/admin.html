@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Администратор: Тёплые руки</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="{{ url_for('index') }}">Тёплые руки</a>
+    <nav>{% if not login %}<a href="{{ url_for('logout') }}">Выйти</a>{% endif %}</nav>
+  </header>
+  <main class="wrap admin">
+  {% if login %}
+    <h2>Вход для администратора</h2>
+    <form method="post" style="max-width:380px;display:flex;flex-direction:column;gap:16px">
+      <label>Пароль<input type="password" name="password" autofocus></label>
+      <button class="btn" type="submit">Войти</button>
+      {% if error %}<p class="badmsg">{{ error }}</p>{% endif %}
+    </form>
+  {% else %}
+    <div class="stats">
+      <div><strong>{{ '{:,}'.format(total).replace(',', ' ') }} сом</strong>пожертвований на сайте</div>
+      <div><strong>{{ donations|length }}</strong>последних платежей</div>
+      <div><strong>{{ volunteers|length }}</strong>волонтёров</div>
+    </div>
+    <h2>Проекты</h2>
+    <div class="wrapx"><table>
+      <tr><th>Проект</th><th>Собрано</th><th>Цель</th></tr>
+      {% for p in projects %}<tr><td>{{ p.name }}</td><td>{{ p.raised }}</td><td>{{ p.goal }}</td></tr>{% endfor %}
+    </table></div>
+    <h2>Пожертвования <a class="btn" style="font-size:14px;padding:6px 16px;margin-left:12px" href="{{ url_for('export') }}">Скачать CSV</a></h2>
+    <div class="wrapx"><table>
+      <tr><th>№</th><th>Проект</th><th>Сумма</th><th>Имя</th><th>Ежемесячно</th><th>Дата</th></tr>
+      {% for d in donations %}<tr><td>{{ d.id }}</td><td>{{ d.project }}</td><td>{{ d.amount }}</td><td>{{ d.donor or '—' }}</td><td>{{ 'да' if d.monthly else 'нет' }}</td><td>{{ d.created }}</td></tr>{% endfor %}
+    </table></div>
+    <h2>Волонтёры</h2>
+    <div class="wrapx"><table>
+      <tr><th>Имя</th><th>Телефон</th><th>Роль</th><th>Дата</th></tr>
+      {% for v in volunteers %}<tr><td>{{ v.name }}</td><td>{{ v.phone }}</td><td>{{ v.role }}</td><td>{{ v.created }}</td></tr>{% endfor %}
+    </table></div>
+  {% endif %}
+  </main>
+</body>
+</html>

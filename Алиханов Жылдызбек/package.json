@@ -1,0 +1,26 @@
+{
+  "name": "ajybek-booking",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Ajybek Booking — Бишкектеги кафе жана ресторандарга онлайн бронь (сайт + Telegram Mini App + бот)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c green,cyan \"npm run dev -w @ajybek/api\" \"npm run dev -w @ajybek/web\"",
+    "build": "npm run build -w @ajybek/api && npm run build -w @ajybek/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "check": "npm run typecheck && npm run test && npm run build",
+    "db:generate": "npm run db:generate -w @ajybek/api",
+    "db:seed": "npm run db:seed -w @ajybek/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "typescript": "^5.9.3"
+  }
+}

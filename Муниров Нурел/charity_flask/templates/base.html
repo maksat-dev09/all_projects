@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Фонд «Тёплые руки»{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  {% set ep = request.endpoint %}
+  <header class="top">
+    <a class="logo" href="{{ url_for('index') }}">Тёплые руки</a>
+    <nav>
+      <a href="{{ url_for('index') }}" class="{{ 'on' if ep == 'index' }}">Главная</a>
+      <a href="{{ url_for('projects_page') }}" class="{{ 'on' if ep == 'projects_page' }}">Проекты</a>
+      <a href="{{ url_for('about') }}" class="{{ 'on' if ep == 'about' }}">О фонде</a>
+      <a href="{{ url_for('volunteer_page') }}" class="{{ 'on' if ep == 'volunteer_page' }}">Волонтёрам</a>
+      <a href="{{ url_for('donate_page') }}" class="navbtn {{ 'on' if ep == 'donate_page' }}">Помочь</a>
+    </nav>
+  </header>
+
+  {% block hero %}
+  <section class="pagehead"><h1>{% block h1 %}{% endblock %}</h1><p>{% block lead %}{% endblock %}</p></section>
+  {% endblock %}
+
+  <main>{% block main %}{% endblock %}</main>
+
+  <footer>Фонд «Тёплые руки». Названия, суммы и проекты на сайте вымышленные, их нужно заменить на ваши. <a href="{{ url_for('admin') }}">Вход для администратора</a></footer>
+
+  <script>window.PROJECTS = {{ projects|tojson }};</script>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
